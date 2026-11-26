@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CyberCortex AI — Frontend
 
 **CyberCortex AI: A Cognitive Multi-Agent Framework for Predictive and Explainable Cyber Defense**
@@ -95,3 +96,7 @@ Response shapes are defined in `src/types/index.ts`. No API keys or secrets are 
 - **Next-stage predictions** are predefined, scenario-based playbook hypotheses, not model predictions.
 - **The case study** is inspired by the general context of the 2024 Change Healthcare ransomware incident. Its events are not historical records.
 - Incident edits, notes, feedback and generated reports are saved in browser storage only; *Settings → Reset demo state* clears them.
+=======
+# CyberCortexAI
+A cognitive multi-agent AI framework for predictive and explainable cyber defense, designed to automate threat detection, investigation, risk assessment, and security decision-making for SOC analysts.
+>>>>>>> f72c1e8c007badb0bb11cba67f4c26a1b2abd4e1
